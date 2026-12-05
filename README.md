@@ -80,18 +80,6 @@ Or open any notebook in `notebooks/` to see the algorithm, the math behind it, a
 
 ---
 
-## Tech stack
-
-NumPy for the math, Matplotlib for the visualizations, scikit-learn **only** as a reference to check correctness against, Jupyter for the notebooks.
-
----
-
-## What I learned
-
-Short notes per algorithm on the thing that wasn't obvious until I implemented it — e.g. why the logistic-regression gradient looks almost identical to the linear one, why feature scaling makes or breaks gradient descent, what the decision-tree split criterion is actually optimizing. *(Filled in as each one lands.)*
-
----
-
 ## Roadmap
 
 - [ ] Finish the six core algorithms above
